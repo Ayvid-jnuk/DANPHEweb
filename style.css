@@ -1,6 +1,4 @@
 :root {
-    /* Add these styles to your global stylesheet, which is used across all site pages. You only need to do this once. All elements in the library derive their variables and base styles from this central sheet, simplifying site-wide edits. For instance, if you want to modify how your h2's appear across the site, you just update it once in the global styles, and the changes apply everywhere. */
-    --primary: #ff6a3e;
     --primaryLight: #ffba43;
     --secondary: #ffba43;
     --secondaryLight: #ffba43;
@@ -116,7 +114,7 @@ body {
     /* prevents padding from adding to the width */
     box-sizing: border-box;
     padding: 0 1.5rem;
-    background-color: var(--primary);
+    background-color: #4e4b66;
     color: var(--bodyTextColorWhite);
     border-radius: 0.25rem;
     display: inline-block;
@@ -127,7 +125,7 @@ body {
     content: "";
     width: 0%;
     height: 100%;
-    background: #000;
+    background: #308197;
     opacity: 1;
     border-radius: 0.25rem;
     position: absolute;
@@ -270,10 +268,10 @@ body {
         font-weight: 700;
         text-align: center;
         margin: 0;
-        color: #fff;
+        color: #ff0000;
         min-width: 9.375rem;
         padding: 0 1.5rem;
-        background-color: var(--primary);
+        background-color: #4e4b66;
         display: inline-block;
         position: relative;
         z-index: 1;
@@ -593,7 +591,7 @@ body {
     margin-top: -6rem;
     max-width: 26ch;
     line-height: 1.2;
-    color: var(--bodyTextColorWhite);
+    color: #d2802392;
   }
   #why-choose-1821 .cs-picture {
     width: 100%;
